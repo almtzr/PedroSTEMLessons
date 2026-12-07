@@ -21,7 +21,7 @@ Each Pedro repository serves a specific role in the ecosystem:
 * `Lesson #8` UART Mode
 * `Lesson #9` Bluetooth Mode
 * `Lesson #10` Pedro Expert
-* [`Download Lessons [PDF]`](https://almtzr.github.io/PedroSTEM/stem_lessons/pedro_stem_en.pdf?v=29112026)
+* [`Download Lessons [PDF]`](https://almtzr.github.io/PedroSTEMLessons/stem_lessons/pedro_stem_en.pdf?v=29112026)
 
 <div align="left">
      <img src="img/pedro_certificate.png" width="60%">
