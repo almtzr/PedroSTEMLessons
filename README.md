@@ -24,7 +24,7 @@ Each Pedro repository serves a specific role in the ecosystem:
 * [`Download Lessons [PDF]`](https://almtzr.github.io/PedroSTEMLessons/stem_lessons/pedro_stem_en.pdf?v=29112026)
 
 <div align="left">
-     <img src="img/pedro_certificate.png" width="60%">
+     <img src="img/homepage_en.png" width="60%">
 </div>
 
 ---
