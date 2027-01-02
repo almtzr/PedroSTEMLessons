@@ -4,7 +4,7 @@ Each Pedro repository serves a specific role in the ecosystem:
 * 📂 [`Pedro 3D Files`](https://github.com/almtzr/Pedro3DFiles): STL files for printing Pedro robot.
 * 📂 [`Pedro Board`](https://github.com/almtzr/PedroBoard): Gerber files, schematics, and PCB layouts for the Pedro controller board.
 * 📂 [`Pedro Firmware`](https://github.com/almtzr/PedroFirmware): Firmware and library to program and control the Pedro robot.
-* 📂 [`Pedro STEM Lessons`](https://github.com/almtzr/PedroSTEMLessons): STEM lessons, activities, and teaching material using the Pedro robot for schools.
+* 📂 [`Pedro STEM Lessons`](https://github.com/almtzr/PedroSTEM): STEM lessons, activities, and teaching material using the Pedro robot for schools.
 
 # 📂 `Pedro STEM`
 
@@ -21,7 +21,7 @@ Each Pedro repository serves a specific role in the ecosystem:
 * `Lesson #8` UART Mode
 * `Lesson #9` Bluetooth Mode
 * `Lesson #10` Pedro Expert
-* [`Download Lessons [PDF]`](https://almtzr.github.io/PedroSTEMLessons/stem_lessons/pedro_stem_en.pdf?v=29112026)
+* [`Download Lessons [PDF]`](https://almtzr.github.io/PedroSTEM/stem_lessons/pedro_stem_en.pdf?v=01012027)
 
 <div align="left">
      <img src="img/homepage_en.png" width="60%">
